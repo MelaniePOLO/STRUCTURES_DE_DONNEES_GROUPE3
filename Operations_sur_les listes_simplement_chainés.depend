@@ -1,0 +1,9 @@
+# depslib dependency file v1.0
+1781031768 source:m:\operations_sur_les listes_simplement_chainés\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"operations_sur_les_listes.h"
+
+1781016799 m:\operations_sur_les listes_simplement_chainés\operations_sur_les_listes.h
+
